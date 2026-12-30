@@ -1,5 +1,5 @@
 """Audio features built from scratch with NumPy: log-mel energies, MFCCs and spectral descriptors."""
-
+   
 import numpy as np
 
 from .config import Config
