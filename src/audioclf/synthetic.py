@@ -1,5 +1,5 @@
 """Labelled synthetic sounds for demos and tests. Each label has a distinct structure."""
-
+   
 import numpy as np
 
 from .audio import write_wav
