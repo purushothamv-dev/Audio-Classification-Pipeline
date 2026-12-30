@@ -1,7 +1,7 @@
 # Audio-Classification-Pipeline
 
 Classifies short WAV clips into sound types. Features are built from scratch with NumPy: log-mel energies, MFCCs and spectral descriptors. Three scikit-learn classifiers are compared with cross-validation, and the best is saved. A synthetic generator makes labelled clips, so the project runs without a download.
-
+   
 ## Sound classes
 
 | Label | What it is |
